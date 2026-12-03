@@ -1,0 +1,14 @@
+https://bancodata.com.br/busca
+http://cvmweb.cvm.gov.br/swb/default.asp?sg_sistema=fundosreg
+https://www.nuinvest.com.br/investir-comparador-fundos.html
+https://maisretorno.com/comparacao-de-fund
+https://magnetis.com.br/fundos-de-investimento
+https://www.infofundos.com/lamina
+https://sidra.ibge.gov.br/home/pnadcm
+http://ipeadata.gov.br/Default.aspx
+https://www.bcb.gov.br/
+https://data.oecd.org/
+https://statusinvest.com.br/
+https://www.fundamentus.com.br/
+https://comparador.smartbrain.com.br/
+https://cvmweb.cvm.gov.br/swb/default.asp?sg_sistema_fundosreg
